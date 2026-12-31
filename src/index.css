@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f4f5f8;
+  background: #0d111a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 14px;
+  font-kerning: normal;
+  --muted: #8a94a8;
+  --line: #252d3d;
+  --panel: #131a27;
+  --panel-soft: #182131;
+  --mint: #64e3bd;
+  --cyan: #66d5e3;
+  --amber: #f4b963;
+  --red: #ff6f78;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100dvh; }
+button, input { font: inherit; }
+button { color: inherit; }
+button:focus-visible, input:focus-visible { outline: 2px solid #68e2c3; outline-offset: 2px; }
+button:disabled { cursor: not-allowed; }
+#root { min-height: 100dvh; }
