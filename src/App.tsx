@@ -14,7 +14,6 @@ import {
   Plus,
   RotateCcw,
   Shuffle,
-  Sparkles,
   Volume2,
   VolumeX,
   X,
@@ -420,7 +419,7 @@ function App() {
   }
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell ${screen === 'setup' ? 'dossier-home' : 'dossier-game'}`}>
       <header className="topbar">
         <button className="brand" onClick={() => screen === 'setup' && setGame(null)} aria-label="Imposter Who home">
           <span className="brand-mark"><Eye size={19} strokeWidth={2.5} /></span>
@@ -488,8 +487,8 @@ function App() {
 
                 <div className="setting-block">
                   <div className="setting-label"><strong>Word category</strong><span>{selectedCategories.length === 0 ? 'Mix All selected' : `${selectedCategories.length} selected`}</span></div>
-                  <div className="category-grid">
-                    <button className={`category-chip mix-chip ${selectedCategories.length === 0 && !customMode ? 'active' : ''}`} onClick={() => { setSelectedCategories([]); setCustomMode(false) }}><Sparkles size={14} /> Mix All</button>
+                      <div className="category-grid">
+                        <button className={`category-chip mix-chip ${selectedCategories.length === 0 && !customMode ? 'active' : ''}`} onClick={() => { setSelectedCategories([]); setCustomMode(false) }}>Mix All</button>
                     {categories.map((category) => (
                       <button key={category.id} className={`category-chip ${selectedCategories.includes(category.id) && !customMode ? 'active' : ''}`} onClick={() => { setCustomMode(false); setSelectedCategories((current) => current.includes(category.id) ? current.filter((id) => id !== category.id) : [...current, category.id]) }}>
                         {category.name}
@@ -505,7 +504,7 @@ function App() {
                     <span className="toggle-icon hint-icon"><Info size={16} /></span><span className="toggle-copy"><strong>Imposter category hint</strong><small>{categoryHint ? 'They’ll know the category, not the word' : 'Hard mode — no hints at all'}</small></span><span className={`switch ${categoryHint ? 'on' : ''}`}><span /></span>
                   </button>
                   <button className="toggle-row" onClick={() => setLastChance((value) => !value)} aria-pressed={lastChance}>
-                    <span className="toggle-icon chance-icon"><Sparkles size={16} /></span><span className="toggle-copy"><strong>Imposter last chance</strong><small>One guess to steal the win if caught</small></span><span className={`switch ${lastChance ? 'on' : ''}`}><span /></span>
+                    <span className="toggle-icon chance-icon"><Clock3 size={16} /></span><span className="toggle-copy"><strong>Imposter last chance</strong><small>One guess to steal the win if caught</small></span><span className={`switch ${lastChance ? 'on' : ''}`}><span /></span>
                   </button>
                 </div>
               </div>
@@ -518,7 +517,6 @@ function App() {
 
             <aside className="setup-aside">
               <div className="aside-card how-card">
-                <div className="aside-sparkle"><Sparkles size={18} /></div>
                 <span className="aside-kicker">HOW TO PLAY</span>
                 <h3>Can you spot<br />the imposter?</h3>
                 <ol className="how-list">
@@ -636,7 +634,7 @@ function App() {
 
         {screen === 'guess' && game && game.caughtId && (
           <section className="game-stage guess-stage">
-            <div className="guess-alert"><span className="guess-star"><Sparkles size={19} /></span><span>LAST CHANCE</span></div>
+            <div className="guess-alert"><span className="last-chance-icon"><Clock3 size={19} /></span><span>LAST CHANCE</span></div>
             <h1>One last <span>guess.</span></h1>
             <p className="guess-intro">The crew caught <strong>{activeNames.get(game.caughtId)}</strong> — but the imposter can still steal the win by naming the secret word.</p>
             <div className="guess-lock"><EyeOff size={18} /><span>Pass the phone to {activeNames.get(game.caughtId)}. Keep the word hidden.</span></div>

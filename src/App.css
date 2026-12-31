@@ -274,3 +274,348 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+.dossier-home {
+  color: #f1e7d3;
+  background: #1c1714;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+.dossier-home .topbar { border-color: #6a5949; background: #1c1714; }
+.dossier-home .brand { color: #f1e7d3; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-home .brand-mark { color: #fff9f0; border: 1px solid #241c17; border-radius: 5px; background: #c8402f; box-shadow: none; }
+.dossier-home .brand-who { color: #f1e7d3; }
+.dossier-home .icon-button { border-color: #8a7662; border-radius: 5px; color: #f1e7d3; background: #1c1714; }
+.dossier-home .install-button { border: 1px solid #241c17; border-radius: 5px; color: #fff9f0; background: #c8402f; }
+.dossier-home .install-button:hover:not(:disabled) { border-color: #241c17; background: #c8402f; }
+.dossier-home .install-button:disabled { color: #fff9f0; background: #c8402f; opacity: 1; }
+.dossier-home .sound-label { color: #f1e7d3; }
+.dossier-home .eyebrow { color: #d5c7b1; }
+.dossier-home .eyebrow-dot { display: none; }
+.dossier-home .setup-main > h1,
+.dossier-home .aside-card h3 { color: #f1e7d3; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-home .setup-main > h1 span { color: #c8402f; }
+.dossier-home .hero-copy { color: #d5c7b1; }
+.dossier-home .panel,
+.dossier-home .aside-card {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  background: #f1e7d3;
+  box-shadow: none;
+}
+.dossier-home .panel { color: #241c17; }
+.dossier-home .section-title h2,
+.dossier-home .setting-label strong,
+.dossier-home .toggle-copy strong { color: #241c17; }
+.dossier-home .section-title p,
+.dossier-home .setting-label > span,
+.dossier-home .empty-hint,
+.dossier-home .choice-note,
+.dossier-home .toggle-copy small { color: #5a4c40; }
+.dossier-home .step-number,
+.dossier-home .how-list li > span {
+  border: 1px solid #241c17;
+  border-radius: 4px;
+  color: #fff9f0;
+  background: #c8402f;
+}
+.dossier-home .count-pill { border-radius: 4px; color: #241c17; background: #e4d8c3; }
+.dossier-home .add-player input,
+.dossier-home .custom-word-input {
+  border: 1px solid #756451;
+  border-radius: 4px;
+  color: #241c17;
+  background: #fff9f0;
+}
+.dossier-home .add-player input::placeholder,
+.dossier-home .custom-word-input::placeholder { color: #5a4c40; }
+.dossier-home input:focus-visible,
+.dossier-home button:focus-visible { outline: 2px solid #c8402f; outline-offset: 3px; }
+.dossier-home .add-button,
+.dossier-home .choice-button,
+.dossier-home .category-chip {
+  border: 1px solid #756451;
+  border-radius: 5px;
+  color: #241c17;
+  background: #fff9f0;
+}
+.dossier-home .add-button { min-height: 38px; }
+.dossier-home .add-button:hover:not(:disabled),
+.dossier-home .category-chip:hover { border-color: #241c17; background: #e4d8c3; }
+.dossier-home .add-button:disabled,
+.dossier-home .choice-button:disabled { color: #5a4c40; background: #e4d8c3; opacity: 1; }
+.dossier-home .choice-button.selected,
+.dossier-home .category-chip.active,
+.dossier-home .custom-chip.active {
+  border-color: #241c17;
+  color: #fff9f0;
+  background: #c8402f;
+}
+.dossier-home .choice-button { min-height: 42px; }
+.dossier-home .category-chip { min-height: 29px; }
+.dossier-home .player-row { border: 1px solid #d1c2aa; border-radius: 4px; background: #e8dcc7; }
+.dossier-home .player-name { color: #241c17; }
+.dossier-home .player-avatar { border: 1px solid #241c17; color: #fff9f0; background: #c8402f; }
+.dossier-home .tiny-button { border-radius: 4px; color: #514337; }
+.dossier-home .tiny-button:hover:not(:disabled) { color: #241c17; background: #d6c8b2; }
+.dossier-home .tiny-button:disabled { color: #66564a; opacity: 1; }
+.dossier-home .tiny-button.remove-player:hover { color: #c8402f; background: #d6c8b2; }
+.dossier-home .shuffle-link { color: #241c17; text-decoration: underline; text-decoration-color: #c8402f; text-underline-offset: 3px; }
+.dossier-home .toggle-list { border-color: #756451; }
+.dossier-home .toggle-row { border-color: #c7b79e; }
+.dossier-home .toggle-icon { border: 1px solid #756451; border-radius: 4px; color: #241c17; background: #e4d8c3; }
+.dossier-home .switch { border: 1px solid #514337; border-radius: 5px; background: #756451; }
+.dossier-home .switch > span { background: #fff9f0; }
+.dossier-home .switch.on { border-color: #241c17; background: #c8402f; }
+.dossier-home .start-button {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #fff9f0;
+  background: #c8402f;
+  box-shadow: 4px 4px 0 #241c17;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.dossier-home .start-button:hover:not(:disabled) {
+  filter: none;
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #241c17;
+}
+.dossier-home .start-button:disabled { border-color: #756451; color: #5a4c40; background: #e4d8c3; box-shadow: none; opacity: 1; }
+.dossier-home .aside-card { padding-top: 25px; }
+.dossier-home .aside-kicker { color: #241c17; }
+.dossier-home .aside-card h3 { margin-top: 10px; color: #241c17; }
+.dossier-home .how-list li > span { width: 21px; height: 21px; }
+.dossier-home .how-list p { color: #514337; }
+.dossier-home .rounds-card { border: 1px solid #241c17; border-radius: 5px; color: #241c17; background: #f1e7d3; }
+.dossier-home .rounds-icon { border: 1px solid #241c17; border-radius: 4px; color: #fff9f0; background: #c8402f; }
+.dossier-home .rounds-card strong { color: #241c17; }
+.dossier-home .rounds-card small { color: #5a4c40; }
+.dossier-home .privacy-note { color: #d5c7b1; }
+.dossier-home .validation-note { color: #f1e7d3; }
+.dossier-home .app-footer { border-color: #6a5949; color: #d5c7b1; }
+.dossier-home .footer-star { color: #f1e7d3; }
+.dossier-home .install-modal-backdrop { background: #241c17; }
+.dossier-home .install-modal { border: 1px solid #241c17; border-radius: 5px; color: #241c17; background: #f1e7d3; box-shadow: 4px 4px 0 #241c17; }
+.dossier-home .install-modal h2,
+.dossier-home .install-instructions strong { color: #241c17; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-home .install-description,
+.dossier-home .install-instructions span { color: #514337; }
+.dossier-home .install-kicker,
+.dossier-home .install-modal-icon { color: #241c17; }
+.dossier-home .install-modal-icon,
+.dossier-home .install-instructions p { border-color: #756451; border-radius: 4px; background: #e4d8c3; }
+.dossier-home .install-close { color: #241c17; background: #f1e7d3; }
+.dossier-home .install-error { color: #8f241c; }
+
+.dossier-game {
+  color: #f1e7d3;
+  background: #1c1714;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+.dossier-game .topbar { border-color: #6a5949; background: #1c1714; }
+.dossier-game .brand { color: #f1e7d3; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-game .brand-mark { color: #fff9f0; border: 1px solid #241c17; border-radius: 5px; background: #c8402f; box-shadow: none; }
+.dossier-game .brand-who { color: #f1e7d3; }
+.dossier-game .icon-button { border-color: #8a7662; border-radius: 5px; color: #f1e7d3; background: #1c1714; }
+.dossier-game .install-button { border: 1px solid #241c17; border-radius: 5px; color: #fff9f0; background: #c8402f; }
+.dossier-game .install-button:hover:not(:disabled) { border-color: #241c17; background: #c8402f; }
+.dossier-game .install-button:disabled { color: #fff9f0; background: #c8402f; opacity: 1; }
+.dossier-game .sound-label,
+.dossier-game .round-pill { color: #f1e7d3; }
+.dossier-game .round-pill { flex-shrink: 0; border: 1px solid #8a7662; border-radius: 4px; background: #1c1714; font-size: 8px; letter-spacing: .6px; padding: 6px 7px; margin-right: 0; white-space: nowrap; }
+.dossier-game .install-button { flex-shrink: 0; padding: 0 8px; white-space: nowrap; }
+.dossier-game .eyebrow,
+.dossier-game .stage-progress { color: #d5c7b1; }
+.dossier-game .eyebrow-dot,
+.dossier-game .live-dot { display: none; }
+.dossier-game .stage-heading h1,
+.dossier-game .pass-card h1,
+.dossier-game .guess-stage > h1,
+.dossier-game .result-stage > h1,
+.dossier-game .secret-card h2,
+.dossier-game .ballot-done h2,
+.dossier-game .install-modal h2 { font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-game .stage-heading h1,
+.dossier-game .guess-stage > h1,
+.dossier-game .result-stage > h1 { color: #f1e7d3; }
+.dossier-game .stage-heading h1 span,
+.dossier-game .guess-stage > h1 span { color: #c8402f; }
+.dossier-game .stage-heading > p,
+.dossier-game .pass-card p,
+.dossier-game .pass-card .pass-subtitle,
+.dossier-game .guess-intro,
+.dossier-game .result-reason { color: #d5c7b1; }
+.dossier-game .pass-card h1 { color: #f1e7d3; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-game .pass-icon { border: 1px solid #241c17; border-radius: 5px; color: #fff9f0; background: #c8402f; }
+.dossier-game .privacy-note { color: #d5c7b1; }
+.dossier-game button:focus-visible,
+.dossier-game input:focus-visible { outline: 2px solid #c8402f; outline-offset: 3px; }
+.dossier-game .reveal-card,
+.dossier-game .round-card,
+.dossier-game .timer-card,
+.dossier-game .secret-card {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #241c17;
+  background: #f1e7d3;
+  box-shadow: none;
+}
+.dossier-game .reveal-cover,
+.dossier-game .crew-role,
+.dossier-game .imposter-role {
+  border-color: #241c17;
+  color: #241c17;
+  background: #f1e7d3;
+}
+.dossier-game .imposter-cover,
+.dossier-game .imposter-role { border-color: #c8402f; }
+.dossier-game .reveal-eye,
+.dossier-game .crew-check,
+.dossier-game .imposter-stamp {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #fff9f0;
+  background: #c8402f;
+}
+.dossier-game .reveal-cover strong,
+.dossier-game .role-label { color: #241c17; }
+.dossier-game .reveal-cover small,
+.dossier-game .reveal-card-footer,
+.dossier-game .crew-category { color: #5a4c40; }
+.dossier-game .imposter-role .role-label { color: #241c17; }
+.dossier-game .secret-word { color: #241c17; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-game .imposter-title { color: #c8402f; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-game .category-hint { border: 1px solid #241c17; border-radius: 5px; color: #fff9f0; background: #c8402f; }
+.dossier-game .hide-pass-button {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #fff9f0;
+  background: #c8402f;
+  box-shadow: 3px 3px 0 #241c17;
+}
+.dossier-game .imposter-role .hide-pass-button { border-color: #241c17; color: #fff9f0; background: #c8402f; }
+.dossier-game .hide-pass-button span,
+.dossier-game .imposter-role .hide-pass-button span { color: #fff9f0; }
+.dossier-game .round-card-top { border-color: #c7b79e; color: #5a4c40; }
+.dossier-game .round-card-top > span:first-child { color: #241c17; }
+.dossier-game .speaker-row { border-radius: 4px; background: #e8dcc7; }
+.dossier-game .speaker-row.first-speaker { color: #fff9f0; background: #c8402f; }
+.dossier-game .speaker-number { color: #5a4c40; }
+.dossier-game .first-speaker .speaker-number,
+.dossier-game .first-speaker .speaker-name { color: #fff9f0; }
+.dossier-game .speaker-avatar { border: 1px solid #241c17; color: #fff9f0; background: #c8402f; }
+.dossier-game .first-speaker .speaker-avatar { color: #241c17; background: #f1e7d3; }
+.dossier-game .speaker-name { color: #241c17; }
+.dossier-game .first-badge { border: 1px solid #fff9f0; border-radius: 4px; color: #fff9f0; }
+.dossier-game .timer-title { color: #241c17; }
+.dossier-game .timer-value { color: #241c17; }
+.dossier-game .timer-controls button {
+  border: 1px solid #756451;
+  border-radius: 4px;
+  color: #241c17;
+  background: #fff9f0;
+}
+.dossier-game .timer-controls button.active { border-color: #241c17; color: #fff9f0; background: #c8402f; }
+.dossier-game .vote-style-toggle { border: 1px solid #241c17; border-radius: 5px; background: #f1e7d3; }
+.dossier-game .vote-style-toggle button { border-radius: 4px; color: #241c17; }
+.dossier-game .vote-style-toggle button.active { color: #fff9f0; background: #c8402f; }
+.dossier-game .vote-instruction { color: #5a4c40; }
+.dossier-game .suspect-button {
+  border: 1px solid #756451;
+  border-radius: 5px;
+  color: #241c17;
+  background: #fff9f0;
+}
+.dossier-game .suspect-button:hover { border-color: #241c17; background: #e4d8c3; }
+.dossier-game .suspect-button.chosen { border-color: #241c17; color: #fff9f0; background: #c8402f; }
+.dossier-game .suspect-avatar { border: 1px solid #241c17; color: #fff9f0; background: #c8402f; }
+.dossier-game .ballot-lock,
+.dossier-game .last-chance-icon {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #fff9f0;
+  background: #c8402f;
+}
+.dossier-game .ballot-step { color: #5a4c40; }
+.dossier-game .secret-card h2,
+.dossier-game .secret-card h2 span { color: #241c17; }
+.dossier-game .secret-card > p,
+.dossier-game .ballot-done p { color: #5a4c40; }
+.dossier-game .ballot-done { color: #c8402f; }
+.dossier-game .guess-alert { color: #f1e7d3; }
+.dossier-game .guess-intro strong { color: #f1e7d3; }
+.dossier-game .guess-lock {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #241c17;
+  background: #f1e7d3;
+}
+.dossier-game .guess-lock svg { color: #c8402f; }
+.dossier-game .guess-label { color: #f1e7d3; }
+.dossier-game .guess-form input {
+  border: 1px solid #756451;
+  border-radius: 5px;
+  color: #241c17;
+  background: #fff9f0;
+}
+.dossier-game .guess-form input::placeholder { color: #5a4c40; }
+.dossier-game .result-icon,
+.dossier-game .result-icon.imposter {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #fff9f0;
+  background: #c8402f;
+}
+.dossier-game .result-kicker,
+.dossier-game .result-kicker.imposter { color: #f1e7d3; }
+.dossier-game .secret-word-card {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #241c17;
+  background: #f1e7d3;
+}
+.dossier-game .secret-word-card > span,
+.dossier-game .secret-word-card small { color: #5a4c40; }
+.dossier-game .revealed-imposters > span { color: #f1e7d3; }
+.dossier-game .secret-word-card strong { color: #241c17; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-game .imposter-name {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #241c17;
+  background: #f1e7d3;
+}
+.dossier-game .imposter-name > span { color: #fff9f0; background: #c8402f; }
+.dossier-game .text-button { color: #f1e7d3; text-decoration: underline; text-decoration-color: #c8402f; text-underline-offset: 3px; }
+.dossier-game .start-button {
+  border: 1px solid #241c17;
+  border-radius: 5px;
+  color: #fff9f0;
+  background: #c8402f;
+  box-shadow: 4px 4px 0 #241c17;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.dossier-game .start-button:hover:not(:disabled) {
+  filter: none;
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #241c17;
+}
+.dossier-game .start-button:disabled { border-color: #756451; color: #5a4c40; background: #e4d8c3; box-shadow: none; opacity: 1; }
+.dossier-game .validation-note,
+.dossier-game .error-note { color: #f1e7d3; }
+.dossier-game .app-footer { border-color: #6a5949; color: #d5c7b1; }
+.dossier-game .footer-star { color: #f1e7d3; }
+.dossier-game .install-modal-backdrop { background: #241c17; }
+.dossier-game .install-modal { border: 1px solid #241c17; border-radius: 5px; color: #241c17; background: #f1e7d3; box-shadow: 4px 4px 0 #241c17; }
+.dossier-game .install-modal h2,
+.dossier-game .install-instructions strong { color: #241c17; font-family: "Bricolage Grotesque", Georgia, serif; }
+.dossier-game .install-description,
+.dossier-game .install-instructions span { color: #514337; }
+.dossier-game .install-kicker,
+.dossier-game .install-modal-icon { color: #241c17; }
+.dossier-game .install-modal-icon,
+.dossier-game .install-instructions p { border-color: #756451; border-radius: 4px; background: #e4d8c3; }
+.dossier-game .install-close { color: #241c17; background: #f1e7d3; }
+.dossier-game .install-error { color: #8f241c; }
+@media (max-width: 390px) {
+  .dossier-game .topbar-right { gap: 6px; }
+  .dossier-game .brand { gap: 7px; font-size: 14px; }
+}
